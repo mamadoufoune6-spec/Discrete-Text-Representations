@@ -1,0 +1,9 @@
+{
+  "nearest_neighbour": true,
+  "vq_ste_identity": true,
+  "stopped_gradient_losses": true,
+  "one_stage_forward_and_gradient_equivalence": true,
+  "rvq_single_global_ste": true,
+  "detached_residual_gradient_routing": true,
+  "encoder_non_affine_layernorm": true
+}

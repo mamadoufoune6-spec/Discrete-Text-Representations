@@ -1,0 +1,29 @@
+{
+  "source_files_preserved": true,
+  "shared_initialization_and_stage_prefixes": true,
+  "identical_batch_orders": true,
+  "ce_checkpoint_selection": true,
+  "weighted_metrics_and_frequency_totals": true,
+  "all_step_losses_and_gradients_finite": true,
+  "test_evaluated": false,
+  "arms": [
+    {
+      "stages": 1,
+      "steps": 294,
+      "training_target_tokens": 299904,
+      "passed": true
+    },
+    {
+      "stages": 2,
+      "steps": 294,
+      "training_target_tokens": 299904,
+      "passed": true
+    },
+    {
+      "stages": 3,
+      "steps": 294,
+      "training_target_tokens": 299904,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "train": {
+    "full_tokens": 2290539,
+    "requested_token_cap": 100000,
+    "tokens": 99968,
+    "omitted_tail_tokens": 32,
+    "sequences": 781,
+    "text_sha256": "c58d555a94ada0882d1e8c0b3dc7ba68e1c269da5ad9e7a057300245d130c4e8",
+    "selected_ids_sha256": "6c5e910cb2d98a71d83dd2232c93f90babe04369dfaba67c21aade1620f90a56"
+  },
+  "validation": {
+    "full_tokens": 246972,
+    "requested_token_cap": 20000,
+    "tokens": 19968,
+    "omitted_tail_tokens": 32,
+    "sequences": 156,
+    "text_sha256": "714a24a5de7459876f7cfdc64837e551dd7cde2a51f95b763ee083fff273e307",
+    "selected_ids_sha256": "b3fab0b1d9eeb97ab6d776362cc145a1311419e747a8962862996203e2b2324b"
+  }
+}

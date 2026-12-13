@@ -1,0 +1,2 @@
+banana bandana banana
+A small tokenizer example.

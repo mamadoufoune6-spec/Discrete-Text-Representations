@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-13",
+  "python": "3.12.10",
+  "tests_passed": 6,
+  "original_archives_byte_identical": true,
+  "markdown_local_links_exist": true,
+  "tokenizer_sha256": "77f11532fb39f143b7b2bf340503bb1dfe9c77056385458dc6bf5237bfc93042",
+  "model_asts_preserved_except_import_spelling": true,
+  "pipeline_check": {
+    "train_tokens": 1024,
+    "validation_tokens": 512,
+    "epochs": 1,
+    "stages": [
+      1,
+      2,
+      3
+    ],
+    "embedding_dim": 256,
+    "hidden_dim": 512,
+    "codebook_size": 512,
+    "batch_size": 8,
+    "sequence_length": 128,
+    "device": "NVIDIA GeForce RTX 4080 SUPER",
+    "seconds": 15.303771000006236,
+    "status": "complete",
+    "control_audit_passed": true,
+    "checkpoint_reload_passed": true,
+    "code_only_prediction_disagreements": [
+      0,
+      0,
+      0
+    ]
+  },
+  "reporting_png_pdf_svg_passed": true
+}
